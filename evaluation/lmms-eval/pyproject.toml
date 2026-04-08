@@ -46,7 +46,7 @@ dependencies = [
     "hf_transfer",
     "pywsd",
     "nltk",
-    "sentencepiece==0.1.99",
+    "sentencepiece==0.2.1",
     "yt-dlp",
     "pycocoevalcap",
     "tqdm-multiprocess",
